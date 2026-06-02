@@ -1,0 +1,133 @@
+.cart-container{
+  width: 90%;
+  margin: auto;
+  padding: 30px 0;
+}
+
+
+.cart-heading{
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #222;
+  font-weight: bold;
+}
+
+
+.empty-cart{
+  text-align: center;
+  color: red;
+  margin-top: 100px;
+}
+
+
+.cart-card{
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.4s ease;
+}
+
+
+.cart-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+
+.cart-card img{
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+.cart-details{
+  flex: 1;
+}
+
+.cart-details h2{
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.cart-details p{
+  font-size: 18px;
+  margin: 8px 0;
+  color: #555;
+}
+
+
+.cart-btn-group{
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+
+.buy-now-btn{
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg,#00c853,#00e676);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 6px 18px rgba(0,200,83,0.3);
+}
+
+
+.buy-now-btn:hover{
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,230,118,0.5);
+}
+
+
+.remove-btn{
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg,#ff1744,#ff5252);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 6px 18px rgba(255,23,68,0.3);
+}
+
+
+.remove-btn:hover{
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(255,82,82,0.5);
+}
+
+
+
+@media(max-width:768px){
+
+  .cart-card{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cart-card img{
+    width: 100%;
+    height: auto;
+  }
+
+  .cart-btn-group{
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+}
